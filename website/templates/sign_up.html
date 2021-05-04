@@ -1,0 +1,47 @@
+{% extends "base.html" %} 
+{% block title %}Sign Up{% endblock %} 
+{% block content %}
+ <div class="container">
+        <a class="links" id="paralogin"></a>
+        <a class="links" id="paracadastro"></a>
+
+        <div class="content">
+
+
+            <!--FORMULÁRIO DE CADASTRO-->
+            <div id="cadastro">
+                <form method="post">
+                    <h1>Cadastro</h1>
+
+                    <p>
+                        <b>
+                            <label for="primeiroNome">Seu nome</label>
+                            <input id="primeiroNome" class = "form-control" name="primeiroNome" required="required" type="text" placeholder="Primeiro Nome" />
+                        </b>
+                    </p>
+                    <p>
+                    <p>
+                        <label for="email">Seu e-mail</label>
+                        <input id="email" class = "form-control" name="email" required="required" type="email" placeholder="contato@dominio.com" />
+                    </p>
+
+                    <p>
+                        <label for="senha1">Sua senha</label>
+                        <input id="senha1" class = "form-control" name="senha1" required="required" type="password" placeholder="ex. 1234" />
+                    </p>
+                    <p>
+                        <label for="senha2">Confirme sua senha</label>
+                        <input  type="password" class = "form-control" id="senha2" name="senha2" placeholder="Confirme sua senha">
+                    </p>
+                    <p>
+                        <input type="submit" value="Cadastrar" />
+                    </p>
+
+                    <p class="link">
+                        Já tem conta?
+                        <a href="/login"> Ir para Login </a>
+                    </p>
+                </form>
+            </div>
+        </div>
+{% endblock %}

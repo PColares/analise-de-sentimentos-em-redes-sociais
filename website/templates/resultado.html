@@ -1,0 +1,17 @@
+{% extends "base.html" %} 
+{% block title %}Resultado{% endblock %} 
+{% block content %}
+<!DOCTYPE html>
+
+    <body>
+            <center><h1>RESULTADO</h1></center>
+            <center>A Palavra chave e:  {{palavrachave}} 
+            <br>
+            E o Período é de {{periodoinicial}} a {{periodofinal}}<br><br><br>
+            <br> 
+
+            <input type="button" onclick= "window.history.back();" value="Colocar outra Palavra Chave">
+            </center>
+    </body>
+</html>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %} 
+{% block title %}Login{% endblock %} 
+{% block content %}
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Login nosso projeto</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/css.css') }}">
+    <link rel="stylesheet" type="text/css" href="css.css">
+    <script src="../static/js/jquery.mask.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <a class="links" id="paralogin"></a>
+        <a class="links" id="paracadastro"></a>
+
+        <div class="content">
+            <div id="login">
+                <form method="post" action="">
+                    <center><img src="../static/css/image/pokebola.png" width=100 height=100></center>
+                    <h1>Login</h1>
+                    <p>
+                        <b>
+                            <label for="email">Seu Email</label>
+                            <input id="email" name="email" required="required" type="email" class="form-control" placeholder="Ex.: user@dominio.com">
+                    </p>
+
+                    <p>
+                        <label for="senha">Sua senha</label>
+                        <input id="senha" name="senha" required="required" class = "form-control" type="password" placeholder="ex. senha" />
+                    </p></b>
+
+                    <p>
+                        <br>
+                        <input type="checkbox" name="manterlogado" id="manterlogado" value="" />
+                        <label for="manterlogado">Manter-me logado</label>
+                    </p>
+                    <p>
+                        <input type="submit" value="Logar" />
+                    </p>
+
+                    <p class="link">
+                        Ainda não tem conta?
+                        <a href="/sign-up">Cadastre-se</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+{% endblock %}

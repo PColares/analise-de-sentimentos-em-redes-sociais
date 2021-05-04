@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Home Page{% endblock %} 
+
+{% block content %}
+<!DOCTYPE html>
+<body>
+        <center>
+            <div class="fundo2">
+                <h2><label for="nome_login">Bem vindo, Admin!</label></h2>
+                <input class="button" type="submit" onclick="location.href='/login';" value="Sair" />
+            </div>
+
+        <form method="post">
+            <div class="content">
+                <div class="fundo">
+                    <img src="../static/css/image/pokebola.png" width=100 height=100>
+                    <p>
+                        <label for="palavrachave">
+                            <h2>What is Lorem Ipsum?</h2>
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.<div class="tracinho"></div>
+                        </label>
+                        <div id="divBusca">
+                            <h2>Buscar</h2>
+                            <input type="text" id="txtBusca" name="palavrachave" placeholder="Palavra-Chave..." required="required" maxlength="11"/>
+                        </div>
+                    <p>
+                        <h2><label>Periodo</label></h2>
+                        <input type="date" id="txtBusca2" name="periodoinicial" placeholder="Ex.: dd/mm/aaaa" data-mask="00/00/0000" maxlength="10" autocomplete="off"required="required">  a   <input type="date" id="txtBusca2" name="periodofinal" placeholder="Ex.: dd/mm/aaaa" data-mask="00/00/0000" maxlength="10" autocomplete="off" required="required"<br><br><div class="tracinho"></div>
+                        <input type="submit" value="Analisar" onclick="location.href='/result';"/>
+                    </p>
+                    <br><br>
+                </div>
+            </div>
+        </form>
+    </center>
+</body>
+{% endblock %}
