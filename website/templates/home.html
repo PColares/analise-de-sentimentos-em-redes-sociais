@@ -1,14 +1,10 @@
-{% extends "base.html" %}
+{% extends "baseaposlogin.html" %}
 {% block title %}Home Page{% endblock %} 
 
 {% block content %}
 <!DOCTYPE html>
 <body>
         <center>
-            <div class="fundo2">
-                <h2><label for="nome_login">Bem vindo, Admin!</label></h2>
-                <input class="button" type="submit" onclick="location.href='/login';" value="Sair" />
-            </div>
 
         <form method="post">
             <div class="content">
@@ -21,12 +17,13 @@
                         </label>
                         <div id="divBusca">
                             <h2>Buscar</h2>
-                            <input type="text" id="txtBusca" name="palavrachave" placeholder="Palavra-Chave..." required="required" maxlength="11"/>
+                            <input type="text" id="txtBu" name="palavrachave" placeholder="Palavra-Chave..." required="required" maxlength="20"/>
                         </div>
                     <p>
                         <h2><label>Periodo</label></h2>
-                        <input type="date" id="txtBusca2" name="periodoinicial" placeholder="Ex.: dd/mm/aaaa" data-mask="00/00/0000" maxlength="10" autocomplete="off"required="required">  a   <input type="date" id="txtBusca2" name="periodofinal" placeholder="Ex.: dd/mm/aaaa" data-mask="00/00/0000" maxlength="10" autocomplete="off" required="required"<br><br><div class="tracinho"></div>
-                        <input type="submit" value="Analisar" onclick="location.href='/result';"/>
+                        <input type="date"  class="PeriodoBusca" name="periodoinicial" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8">  a   
+                        <input type="date"  class="PeriodoBusca" name="periodofinal" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8"><br><br><div class="tracinho"></div>
+                        <input type="submit" value="Analisar" onclick="location.href='/home';"/>
                     </p>
                     <br><br>
                 </div>

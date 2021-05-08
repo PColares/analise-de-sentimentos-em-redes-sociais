@@ -1,16 +1,29 @@
-{% extends "base.html" %} 
+{% extends "baseaposlogin.html" %} 
 {% block title %}Resultado{% endblock %} 
 {% block content %}
 <!DOCTYPE html>
 
-    <body>
-            <center><h1>RESULTADO</h1></center>
-            <center>A Palavra chave e:  {{palavrachave}} 
-            <br>
-            E o Período é de {{periodoinicial}} a {{periodofinal}}<br><br><br>
-            <br> 
 
-            <input type="button" onclick= "window.history.back();" value="Colocar outra Palavra Chave">
+    <body><center><div class="fundo">
+            <h1>Histórico de Pesquisa</h1>
+<table>
+  <tr>
+    <th>N° da Pesquisa</th>
+    <th>Palavras</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td href="/cadastrarpalavras">{{palavrachave}} </td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>{{primeironome}}</td>
+  </tr>
+</table>
+<br><br><br>
+            <br></div>
+
+            <input type="button" style="width:30%;height:10%" onclick=" location.href='/cadastrarpalavras';" value="Cadastrar outra Palavra Chave">
             </center>
     </body>
 </html>
