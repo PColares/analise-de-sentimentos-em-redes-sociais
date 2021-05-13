@@ -1,0 +1,33 @@
+{% extends "baseaposlogin.html" %} 
+{% block title %}Pesquisa{% endblock %} 
+{% block content %}
+<!DOCTYPE html>
+
+
+    <body><center><div class="fundo">
+            <h1>Histórico de Pesquisa</h1>
+<table>
+  <tr>
+    <th>N° de Pesquisa</th>
+   	<th>Descrição</th>
+    <th>Palavras</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>{{descricao}}</td>
+    <td>{{palavrachave}} </td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>{{descricao}}</td>
+    <td>{{palavrachave}} </td>
+  </tr>
+</table>
+<br><br><br>
+            <br></div>
+
+            <input type="button" style="width:30%;height:10%" onclick=" location.href='/cadastrarpalavras';" value="Cadastrar outra Palavra Chave">
+            </center>
+    </body>
+</html>
+{% endblock %}

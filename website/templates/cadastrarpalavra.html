@@ -1,0 +1,38 @@
+{% extends "baseaposlogin.html" %}
+{% block title %}Cadastro Page{% endblock %} 
+
+{% block content %}
+<!DOCTYPE html>
+<body>
+        <center>
+
+        <form method="post">
+            <div class="content">
+                <div class="fundo">
+                    <img src="../static/css/image/pokebola.png" width=100 height=100>
+                    <p>
+                        <label for="palavrachave">
+                            <p><h2>Cadastro de Pesquisas</h2></p>
+                            <br>
+                            <div class="tracinho"></div>
+                        </label>
+                            <h2>Descrição</h2>
+                            <input type="text" id="txtBu" name="descrição" placeholder="Coloque a sua Descrição" required="required"/>
+                            <br></p>
+                        <div id="divPalavraChave">
+                            <h2>PalavraChave</h2>
+                            <input type="text" id="txtBu" name="palavrachave" placeholder="Coloque a sua Palavra que procuras" required="required" maxlength="20"/>
+                        </div>
+                    <p>
+                        <h2><label>Periodo</label></h2>
+                        <input type="date"  class="PeriodoBusca" style = "width: 180px"name="periodoinicial" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8">  a   
+                        <input type="date"  class="PeriodoBusca" style = "width: 180px" name="periodofinal" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8"><br><br><div class="tracinho"></div>
+                        <input type="submit" value="Registrar Palavra" onclick="location.href='/cadastrarpalavra';"/>
+                    </p>
+                    <br><br>
+                </div>
+            </div>
+        </form>
+    </center>
+</body>
+{% endblock %}
