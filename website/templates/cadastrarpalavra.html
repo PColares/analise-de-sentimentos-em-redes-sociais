@@ -1,38 +1,52 @@
 {% extends "baseaposlogin.html" %}
-{% block title %}Cadastro Page{% endblock %} 
-
+{% block title %}Cadastro de Pesquisa{% endblock %} 
 {% block content %}
 <!DOCTYPE html>
-<body>
-        <center>
 
-        <form method="post">
+<body>
+    <center>
+    <br>
+        <form method="POST">
             <div class="content">
                 <div class="fundo">
-                    <img src="../static/css/image/pokebola.png" width=100 height=100>
+                    <br>
+                    <img src="../static/css/image/pokebola.png" width="150px" height="150px">
                     <p>
                         <label for="palavrachave">
-                            <p><h2>Cadastro de Pesquisas</h2></p>
-                            <br>
-                            <div class="tracinho"></div>
+                            <p><h1>Cadastro de Pesquisa</h1></p>
                         </label>
                             <h2>Descrição</h2>
-                            <input type="text" id="txtBu" name="descrição" placeholder="Coloque a sua Descrição" required="required"/>
+                            <input type="text" id="txtBu" name="descrição" placeholder="Digite uma Descrição"/>
                             <br></p>
                         <div id="divPalavraChave">
                             <h2>PalavraChave</h2>
-                            <input type="text" id="txtBu" name="palavrachave" placeholder="Coloque a sua Palavra que procuras" required="required" maxlength="20"/>
+                            <input type="text" id="txtBu" name="palavrachave" placeholder="Digite uma palavra" maxlength="20"/>
                         </div>
                     <p>
                         <h2><label>Periodo</label></h2>
-                        <input type="date"  class="PeriodoBusca" style = "width: 180px"name="periodoinicial" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8">  a   
-                        <input type="date"  class="PeriodoBusca" style = "width: 180px" name="periodofinal" placeholder="Ex.: dd/mm/aaaa" required="required" maxlength="8"><br><br><div class="tracinho"></div>
-                        <input type="submit" value="Registrar Palavra" onclick="location.href='/cadastrarpalavra';"/>
-                    </p>
+                        <input type="date"  class="PeriodoBusca" style = "width: 180px"name="periodoinicial" placeholder="Ex.: dd/mm/aaaa"" maxlength="8">  a   
+                        <input type="date"  class="PeriodoBusca" style = "width: 180px" name="periodofinal" placeholder="Ex.: dd/mm/aaaa"" maxlength="8"><br><br><div class="tracinho"></div>
+                        <input type="submit" value="Buscar"/>
+                        <input type="reset" value="Limpar pesquisa"/>
+                        <input type="reset" value="Salvar"/>
+                     </p>
                     <br><br>
-                </div>
             </div>
-        </form>
+            <h1>Notes</h1>
+            <ul class="list-group list-group-flush" id="notes">
+              {% for note in user.notes %}
+              <li class="list-group-item">
+                {{ note.data }}
+              </li>
+              {% endfor %}
+            </ul>
+            <form method="POST">
+              <textarea name="note" id="note" class="form-control"></textarea>
+              <br />
+              <div>
+                <button type="submit" class="btn btn-primary">Add Note</button>
+              </div>
+            </form>
     </center>
 </body>
 {% endblock %}

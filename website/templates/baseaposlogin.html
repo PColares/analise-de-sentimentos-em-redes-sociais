@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="/website/static/css/stylesheet.css" media="screen" />
     <link
       rel="stylesheet"
       href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
@@ -21,8 +22,8 @@
   </head>
   <body>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/css.css') }}">
-    <link rel="stylesheet" type="text/css" href="css.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/stylesheet.css') }}">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <script src="../static/js/jquery.mask.min.js"></script>
 
      {% with messages = get_flashed_messages(with_categories=true) %} {% if
@@ -44,32 +45,50 @@
       {% endif %} {% endfor %} {% endif %} {% endwith %}
 
     <center>
-		<nav class="navbar navbar-dark bg-dark" style="width:52%;height:10%">
-      {% if user.is_authenticated %}
-      <h2 style="color: white" href="/">Bem vindo, {{user.primeiro_Nome}}</h2>
-       {% endif %}
-  		<a class="navbar-brand" href="/home">Menu</a>
-      <input class="button" type="submit" onclick="location.href='/logout';" value="Sair" style="width:10%;height:10%"/>
-  		</nav>
+      <nav class="navbar navbar-dark bg-dark" style="width:80%;height:10%">
+        {% if user.is_authenticated %}
+          <button class="navbar-toggler" 
+                  type="button" 
+                  data-toggle="collapse" 
+                  data-target="#navbarToggleExternalContent" 
+                  aria-controls="navbarToggleExternalContent" 
+                  aria-expanded="false" 
+                  aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="navbar-brand" href="/">Bem vindo, {{user.primeiro_Nome}}!</div>
+        {% endif %}
+        <input class="button" type="submit" onclick="location.href='/logout';" value="Sair" style="width:10%;height:10%"/>
+      </nav>
+      <br>
+      <center>
+        <div class="pos-f-t">
+          <div class="collapse" id="navbarToggleExternalContent" style="width:80%;">
+            <div class="bg-dark p-4">
+              <p> <a class="text-white h4" href="/dados_pessoais">Dados Pessoais</a> </p>
+              <p> <a class="text-white h4" href="/cadastrarpalavras">Criar e Manter pesquisa</a> </p>
+              <p> <a class="text-white h4" href="/pesquisa">Exportar Dados</a> </p>
+              <p> <a class="text-white h4" href="/dashboard">DashBoard</a> </p>
+            </div>
+          </div>
+        </div>
+      </center>
+
   	</center>
 
     <div class = "container"> {% block content %} {% endblock %}</div>
 
-
     <script
       src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
       integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-      crossorigin="anonymous"
-    ></script>
+      crossorigin="anonymous"></script>
     <script
       src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
       integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-      crossorigin="anonymous"
-    ></script>
+      crossorigin="anonymous"></script>
     <script
       src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
       integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-      crossorigin="anonymous"
-    ></script>
+      crossorigin="anonymous"></script>
   </body>
 </html>

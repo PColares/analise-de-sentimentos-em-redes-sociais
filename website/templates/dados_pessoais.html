@@ -1,0 +1,52 @@
+{% extends "baseaposlogin.html" %}
+{% block title %}Sign Up{% endblock %} 
+{% block content %}
+ <div class="container">
+        <a class="links" id="paralogin"></a>
+        <a class="links" id="paracadastro"></a>
+
+        <div class="content">
+
+            <!--FORMULÁRIO DE CADASTRO-->
+            <div id="cadastro">
+                <center>
+                    <img src="../static/css/image/pokebola.png" width="150px" height="150px">
+                </center>
+                <form>
+                    <h1>Dados Pessoais</h1>
+                    <p>
+                        <b>
+                            <label for="primeiroNome">Nome</label>
+                            <input id="primeiroNome" class = "form-control" name="primeiroNome" required="required" type="text" placeholder="Primeiro Nome" />
+                        </b>
+                    </p>
+                    <p>
+                    <p>
+                        <b>
+                        <label for="email">E-mail</label>
+                        <input id="email" class = "form-control" name="email" required="required" type="email" placeholder="contato@dominio.com" />
+                    </b>
+                    </p>
+
+                    <p>
+                        <b>
+                        <label for="senha1">Senha</label>
+                        <input id="senha1" class = "form-control" name="senha1" required="required" type="password" placeholder="ex. 1234" />
+                    </b>
+                    </p>
+                    <p>
+                        <b>
+                        <label for="senha2">Confirmar senha</label>
+                        <input  type="password" class = "form-control" id="senha2" name="senha2" placeholder="Confirme sua senha">
+                    </b>
+                    </p>
+                    <br>
+                    <p>
+                        <b>
+                        <input type="reset" value="Atualizar" />
+                        </b>
+                    </p>
+                </form>
+            </div>
+        </div>
+{% endblock %}

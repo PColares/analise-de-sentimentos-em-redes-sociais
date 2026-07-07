@@ -6,8 +6,8 @@
     <meta charset="UTF-8" />
     <title>Login nosso projeto</title>
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/css.css') }}">
-    <link rel="stylesheet" type="text/css" href="css.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/stylesheet.css') }}">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <script src="../static/js/jquery.mask.min.js"></script>
 </head>
 <body>
@@ -22,12 +22,12 @@
                     <h1>Login</h1>
                     <p>
                         <b>
-                            <label for="email">Seu Email</label>
+                            <label for="email">Email: </label>
                             <input id="email" name="email" required="required" type="email" class="form-control" placeholder="Ex.: user@dominio.com">
                     </p>
 
                     <p>
-                        <label for="senha">Sua senha</label>
+                        <label for="senha">Senha: </label>
                         <input id="senha" name="senha" required="required" class = "form-control" type="password" placeholder="ex. senha" />
                     </p></b>
 
@@ -37,7 +37,7 @@
                         <label for="manterlogado">Manter-me logado</label>
                     </p>
                     <p>
-                        <input type="submit" value="Logar" />
+                        <input type="submit" value="Login" />
                     </p>
 
                     <p class="link">

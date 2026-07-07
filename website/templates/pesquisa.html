@@ -2,32 +2,52 @@
 {% block title %}Pesquisa{% endblock %} 
 {% block content %}
 <!DOCTYPE html>
-
-
-    <body><center><div class="fundo">
-            <h1>Histórico de Pesquisa</h1>
-<table>
-  <tr>
-    <th>N° de Pesquisa</th>
-   	<th>Descrição</th>
-    <th>Palavras</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>{{descricao}}</td>
-    <td>{{palavrachave}} </td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>{{descricao}}</td>
-    <td>{{palavrachave}} </td>
-  </tr>
-</table>
-<br><br><br>
-            <br></div>
-
-            <input type="button" style="width:30%;height:10%" onclick=" location.href='/cadastrarpalavras';" value="Cadastrar outra Palavra Chave">
-            </center>
-    </body>
+<body>
+  <center>
+    <br>
+    <div class="fundo">
+      <h1>Pesquisa</h1>
+      <table>
+        <thead>
+        <tr>
+          <th scope="col">Exportar</th>
+          <th scope="col">N° de Pesquisa</th>
+          <th scope="col">Descrição</th>
+          <th scope="col">Palavra</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>1</td>
+          <td>{{descricao}}</td>
+          <td><a href="/dashboard/{{palavrachave}}"></a> Tecnologia</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>2</td>
+          <td>{{descricao}}</td>
+          <td>Ciência</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>3</td>
+          <td>{{descricao}}</td>
+          <td>Vacina</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>4</td>
+          <td>{{descricao}}</td>
+          <td>Mercado</td>
+        </tr>
+      </tbody>
+      </table>
+      <br>
+      <input type="button" style="width:auto;height:10%" onclick=" location.href='/home';" value="Exportar">
+      <br><br><div></div>
+    </div>
+  </center>
+</body>
 </html>
 {% endblock %}

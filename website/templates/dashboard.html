@@ -1,7 +1,63 @@
 {% extends "baseaposlogin.html" %}
-{% block title %}Dashboard Page{% endblock %} 
-
+{% block title %}Dashboard{% endblock %} 
 {% block content %}
+<!DOCTYPE html>
 <body>
+    <center>
+        <br>
+    <div class="fundo">
+      <h1>Pesquisa</h1>
+      <table>
+        <thead>
+        <tr>
+          <th scope="col">Exportar</th>
+          <th scope="col">N° de Pesquisa</th>
+          <th scope="col">Descrição</th>
+          <th scope="col">Palavra</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>1</td>
+          <td>{{descricao}}</td>
+          <td><a href="/dashboard/{{palavrachave}}"></a>Tecnologia</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>2</td>
+          <td>{{descricao}}</td>
+          <td>Ciência</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>3</td>
+          <td>{{descricao}}</td>
+          <td>Vacina</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" name="palavrachave" id="notes" value="Market"></td>
+          <td>4</td>
+          <td>{{descricao}}</td>
+          <td><label for="notes">Market</label></td>
+        </tr>
+      </tbody>
+      </table>
+      <br>
+      <input type="submit" style="width:auto;height:10%" value="Dashboard">
+      <br><br><div></div>
+    </div>
+        {% if graph1 == "Nenhuma palavra selecionada" %}
+        <h3 style="color:white" >Parece que você não tem nenhuma pesquisa disponível. Vá para a página de "Criar e Manter Pesquisa"!</h3>
+        {% else %}
+        <img src='data:image/png;base64,{{ graph1 }}' style="border: 5px solid #555;" width="80%" height="80%" alt=""">
+        <br>
+        <br>
+        <input type="button" style="width:auto;height:10%" onclick=" location.href='/home';" value="Baixar Relatório">
+        <input type="button" style="width:auto;height:10%" onclick=" location.href='/cadastrarpalavras';" value="Nova Consulta">
+        <input type="button" style="width:auto;height:10%" onclick=" location.href='/home';" value="Voltar">
+        {% endif %}
+    </center>
 </body>
+</html>
 {% endblock %}
